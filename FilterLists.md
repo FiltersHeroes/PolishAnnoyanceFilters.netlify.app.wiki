@@ -7,7 +7,7 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`subscribe`        |Adres URL do listy.                                                                | X
 |`subscribeType`    |Typ linku subskrypcyjnego (`abp` lub `ubo`).                                       | X
 |`issues`           |Adres URL do zgłoszeń na GitHubie, GitLabie lub BitBucketcie.                      |
-|`chat`             |Adres URL do czatu, np. na Discordzie.                                             |
+|`chat`             |Adres URL do czatu, np. Discord.                                                   |
 |`mail`             |Adres e-mail.                                                                      |
 |`form`             |Adres URL do formularza.                                                           |
 |`donate`           |Adres URL do wsparcia pieniężnego.                                                 |
