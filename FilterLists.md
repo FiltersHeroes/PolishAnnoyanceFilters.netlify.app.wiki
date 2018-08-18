@@ -12,6 +12,7 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`form`             |Adres URL do formularza.                                                           |
 |`donate`           |Adres URL do wsparcia pieniężnego.                                                 |
 |`home`             |Adres URL do strony głównej.                                                       |
+|`modules`          |Adres URL do modułów.                                                              |
 |`requiredLocation` |Adres URL do wymaganego zasobu.                                                    |
 |`requiredTitle`    |Nazwa wymaganego zasobu.                                                           |
 |`requiredType`     |Typ linku wymaganego zasobu  (`abp`, `ubo` lub `normal`).                          |
