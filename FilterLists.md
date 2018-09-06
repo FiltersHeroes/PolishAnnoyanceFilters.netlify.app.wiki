@@ -6,6 +6,7 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`desc`             |Opis listy.                                                                        | X
 |`subscribe`        |Adres URL do listy.                                                                | X
 |`subscribeType`    |Typ linku subskrypcyjnego (`abp` lub `ubo`).                                       | X
+|`adblocker`        |Kompatybilność z adblockerami. Możliwe wartości to AB, ABP, uBO, NA i AG.          | X
 |`issues`           |Adres URL do zgłoszeń na GitHubie, GitLabie lub BitBucketcie.                      |
 |`chat`             |Adres URL do czatu, np. Discord.                                                   |
 |`mail`             |Adres e-mail.                                                                      |
@@ -24,9 +25,6 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`requiredType3`    |Typ linku trzeciego wymaganego zasobu  (`abp`, `ubo` lub `normal`).                |
 |`requiredLocation4`|Adres URL do czwartego wymaganego zasobu.                                          |
 |`requiredTitle4`   |Nazwa czwartego wymaganego zasobu.                                                 |
-|`requiredType4`    |Typ linku czwartego wymaganego zasobu (`abp`, `ubo` lub `normal`).                 |                  
-|`AB`               |Jeżeli lista jest kompatybilna z AdBlockiem, to wpisać `1`.                        |
-|`ABP`              |Jeżeli lista jest kompatybilna z AdBlockiem Plus, to wpisać `1`.                   |
-|`uBO`              |Jeżeli lista jest kompatybilna z uBlockiem Origin, to wpisać `1`.                  |
-|`NA`               |Jeżeli lista jest kompatybilna z Nano Adblockerem, to wpisać `1`.                  |
-|`AG`               |Jeżeli lista jest kompatybilna z AdGuardem, to wpisać `1`.                         |
+|`requiredType4`    |Typ linku czwartego wymaganego zasobu (`abp`, `ubo` lub `normal`).                 |
+|`category`         |Kategorie list (np.reklamy, społecznościowe, bezpieczeństwo).                      |
+|`lang`             |Język stron zawartych na liście (aktualnie jest pl dla polskich, a dla reszty nic) |                                            
