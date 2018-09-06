@@ -27,4 +27,4 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`requiredTitle4`   |Nazwa czwartego wymaganego zasobu.                                                 |
 |`requiredType4`    |Typ linku czwartego wymaganego zasobu (`abp`, `ubo` lub `normal`).                 |
 |`category`         |Kategorie list (np.reklamy, społecznościowe, bezpieczeństwo).                      |
-|`lang`             |Język stron zawartych na liście (aktualnie jest pl dla polskich, a dla reszty nic) |                                            
+|`lang`             |Język stron zawartych na liście (aktualnie jest tylko pl dla polskich).            |                                            
