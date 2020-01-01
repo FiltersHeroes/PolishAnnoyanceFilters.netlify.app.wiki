@@ -5,7 +5,6 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`title`            |Nazwa listy.                                                                       | X
 |`desc`             |Opis listy.                                                                        | X
 |`subscribe`        |Adres URL do listy.                                                                | X
-|`subscribeType`    |Typ linku subskrypcyjnego (`abp` lub `ubo`).                                       | X
 |`adblocker`        |Kompatybilność z adblockerami. Możliwe wartości to AB, ABP, uBO, NA i AG.          | X
 |`issues`           |Adres URL do zgłoszeń na GitHubie, GitLabie lub BitBucketcie.                      |
 |`chat`             |Adres URL do czatu, np. Discord.                                                   |
