@@ -5,7 +5,7 @@ Zestaw danych: [FilterLists.toml](https://github.com/PolishFiltersTeam/PolishAnn
 |`title`            |Nazwa listy.                                                                       | X
 |`desc`             |Opis listy (można używać Markdown).                                                | X
 |`subscribe`        |Adres URL do listy.                                                                | X
-|`adblocker`        |Kompatybilność z adblockerami. Możliwe wartości to `ABP` (AB, ABP, uBO, NA i AG), `uBO` (uBO i NA), `NA`, `AG`, `hosts` (wszystkie programy obsługujące hosts włącznie z Pi-hole) i `Ph` (tylko Pi-hole).          | X
+|`adblocker`        |Kompatybilność z adblockerami. Możliwe wartości to `ABP` (AB, ABP, uBO i AG), `uBO`, `AG`, `hosts` (wszystkie programy obsługujące hosts włącznie z Pi-hole) i `Ph` (tylko Pi-hole).          | X
 |`issues`           |Adres URL do zgłoszeń na GitHubie, GitLabie lub BitBucketcie.                      |
 |`chat`             |Adres URL do czatu, np. Discord.                                                   |
 |`mail`             |Adres e-mail.                                                                      |
