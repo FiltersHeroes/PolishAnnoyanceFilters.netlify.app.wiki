@@ -1,1 +1,1 @@
-Witaj na wiki PolishAnnoyanceFilters.netlify.com!
+Witaj na wiki PolishAnnoyanceFilters.netlify.app!
